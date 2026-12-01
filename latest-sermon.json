@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-23T23:27:07Z",
+  "updated": "2026-12-01T01:13:24Z",
   "channel": "https://www.youtube.com/@Mychurchunlimited",
   "videos": [
+    {
+      "title": "Grace Alert",
+      "speaker": "Pastor Adam Newell",
+      "date": "2026-11-29",
+      "description": "The Galatians began by the Spirit and then forgot what Jesus accomplished, trying to finish by their own effort what grace had already completed. Jesus already made you right with God, His presence has not left you, and His love was never a reward for your performance, because by a single offering H",
+      "url": "https://www.youtube.com/watch?v=GGpNJWR_wJs",
+      "thumbnail": "https://img.youtube.com/vi/GGpNJWR_wJs/maxresdefault.jpg",
+      "videoId": "GGpNJWR_wJs"
+    },
     {
       "title": "Two Mountains, One Amen",
       "speaker": "Pastor Brandon Ball",
@@ -100,15 +109,6 @@
       "url": "https://www.youtube.com/watch?v=dUoS3W1n20k",
       "thumbnail": "https://img.youtube.com/vi/dUoS3W1n20k/maxresdefault.jpg",
       "videoId": "dUoS3W1n20k"
-    },
-    {
-      "title": "Mixed Messages",
-      "speaker": "Pastor Brandon Ball",
-      "date": "2026-09-06",
-      "description": "Mix familiar phrases from five different sports and you get nonsense; mix Moses into the gospel of Jesus and you get the same confusion. Paul called it perverting the gospel, and he refused to yield to it for even an hour. There is only one gospel: salvation by grace through faith in Christ, with no",
-      "url": "https://www.youtube.com/watch?v=ltlRkVcDPhI",
-      "thumbnail": "https://img.youtube.com/vi/ltlRkVcDPhI/maxresdefault.jpg",
-      "videoId": "ltlRkVcDPhI"
     }
   ]
 }
