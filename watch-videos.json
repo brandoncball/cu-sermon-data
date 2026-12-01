@@ -1,7 +1,17 @@
 {
-  "updated": "2026-11-23T23:46:31Z",
+  "updated": "2026-12-01T01:48:17Z",
   "channel": "https://www.youtube.com/@Mychurchunlimited",
   "videos": [
+    {
+      "title": "Grace Alert",
+      "speaker": "Pastor Adam Newell",
+      "date": "2026-11-29",
+      "description": "The Galatians began by the Spirit and then forgot what Jesus accomplished, trying to finish by their own effort what grace had already completed. Jesus already made you right with God, His presence has not left you, and His love was never a reward for your performance, because by a single offering H",
+      "start": 2158,
+      "url": "https://www.youtube.com/watch?v=GGpNJWR_wJs",
+      "thumbnail": "https://img.youtube.com/vi/GGpNJWR_wJs/hqdefault.jpg",
+      "videoId": "GGpNJWR_wJs"
+    },
     {
       "title": "Two Mountains, One Amen",
       "speaker": "Pastor Brandon Ball",
@@ -81,16 +91,6 @@
       "url": "https://www.youtube.com/watch?v=PMjlcQPbjgA",
       "thumbnail": "https://img.youtube.com/vi/PMjlcQPbjgA/hqdefault.jpg",
       "videoId": "PMjlcQPbjgA"
-    },
-    {
-      "title": "Preposterous",
-      "speaker": "Pastor Brandon Ball",
-      "date": "2026-09-27",
-      "description": "The message of the cross sounds preposterous: that you are made perfect by another Man\u2019s effort, the way it would be absurd to think you grow stronger while someone else does the push-ups. Yet that is exactly what God did, perfecting us forever by one offering. The wisdom of this world could never i",
-      "start": 1854,
-      "url": "https://www.youtube.com/watch?v=w__VPv0kL9c",
-      "thumbnail": "https://img.youtube.com/vi/w__VPv0kL9c/hqdefault.jpg",
-      "videoId": "w__VPv0kL9c"
     }
   ]
 }
