@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-01T01:48:17Z",
+  "updated": "2026-12-08T01:49:21Z",
   "channel": "https://www.youtube.com/@Mychurchunlimited",
   "videos": [
+    {
+      "title": "Shut In by God",
+      "speaker": "Pastor Brandon Ball",
+      "date": "2026-12-06",
+      "description": "Noah didn't close the door of the Ark; God did, and everyone inside was safe from the flood. In the same way, you entered through Jesus, the Door, and He holds you secure because He always lives to intercede for you. Rest in what He finished, knowing God has sworn He will not be angry with you and J",
+      "start": 2053,
+      "url": "https://www.youtube.com/watch?v=qfuJFUKUxKU",
+      "thumbnail": "https://img.youtube.com/vi/qfuJFUKUxKU/hqdefault.jpg",
+      "videoId": "qfuJFUKUxKU"
+    },
     {
       "title": "Grace Alert",
       "speaker": "Pastor Adam Newell",
@@ -81,16 +91,6 @@
       "url": "https://www.youtube.com/watch?v=TMGzpyOlnRs",
       "thumbnail": "https://img.youtube.com/vi/TMGzpyOlnRs/hqdefault.jpg",
       "videoId": "TMGzpyOlnRs"
-    },
-    {
-      "title": "Uncomplicated",
-      "speaker": "Pastor Brandon Ball",
-      "date": "2026-10-04",
-      "description": "Under the Old Covenant, forgiveness was a complicated recipe of priests, altars, and endless offerings that could never take away sins. Then Jesus, the Lamb without blemish, offered Himself once and sat down. Now God calls you what the Law demanded of every sacrifice: holy, blameless, and without bl",
-      "start": 2186,
-      "url": "https://www.youtube.com/watch?v=PMjlcQPbjgA",
-      "thumbnail": "https://img.youtube.com/vi/PMjlcQPbjgA/hqdefault.jpg",
-      "videoId": "PMjlcQPbjgA"
     }
   ]
 }
