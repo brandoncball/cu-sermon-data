@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-01T01:13:24Z",
+  "updated": "2026-12-08T01:23:51Z",
   "channel": "https://www.youtube.com/@Mychurchunlimited",
   "videos": [
+    {
+      "title": "Shut In by God",
+      "speaker": "Pastor Brandon Ball",
+      "date": "2026-12-06",
+      "description": "Noah didn't close the door of the Ark; God did, and everyone inside was safe from the flood. In the same way, you entered through Jesus, the Door, and He holds you secure because He always lives to intercede for you. Rest in what He finished, knowing God has sworn He will not be angry with you and J",
+      "url": "https://www.youtube.com/watch?v=qfuJFUKUxKU",
+      "thumbnail": "https://img.youtube.com/vi/qfuJFUKUxKU/maxresdefault.jpg",
+      "videoId": "qfuJFUKUxKU"
+    },
     {
       "title": "Grace Alert",
       "speaker": "Pastor Adam Newell",
@@ -100,15 +109,6 @@
       "url": "https://www.youtube.com/watch?v=ToNnJ8LNW5s",
       "thumbnail": "https://img.youtube.com/vi/ToNnJ8LNW5s/maxresdefault.jpg",
       "videoId": "ToNnJ8LNW5s"
-    },
-    {
-      "title": "The Unequal Exchange",
-      "speaker": "Pastor Adam Newell",
-      "date": "2026-09-13",
-      "description": "Questions about grace? Ask Grace any time: https://www.graceanswers.com/ask\nLive every Sunday at 10 AM Central in Birmingham, Alabama, and online. Plan your visit: https://www.mychurchunlimited.com/connect",
-      "url": "https://www.youtube.com/watch?v=dUoS3W1n20k",
-      "thumbnail": "https://img.youtube.com/vi/dUoS3W1n20k/maxresdefault.jpg",
-      "videoId": "dUoS3W1n20k"
     }
   ]
 }
